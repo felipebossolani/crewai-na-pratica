@@ -53,20 +53,20 @@ python lb1_fundamentos/02_sequential_vs_hierarchical.py --modo ambos
 ### LB2 — Criando Crews
 
 ```bash
-# Crew Sequential completa
-python lb2_crews/01_sequential_crew.py
+# Crew com tools integradas (evolução do LB1)
+python lb2_crews_avancadas/01_crew_com_tools.py
 
-# Crew Hierarchical com manager
-python lb2_crews/02_hierarchical_crew.py
+# Task chains: context, dependencies e validação (com Reviewer)
+python lb2_crews_avancadas/02_task_chains.py
 
-# Task chains com context e dependencies
-python lb2_crews/03_task_chains.py
+# Tools showcase: @tool + BaseTool + MCP pattern
+python lb2_crews_avancadas/03_tools_showcase.py
 
-# Tools: built-in + custom
-python lb2_crews/04_tools_integration.py
-
-# Memory e Knowledge
-python lb2_crews/05_memory_knowledge.py
+# Memory e Knowledge: comparação de outputs
+python lb2_crews_avancadas/04_memory_knowledge.py --modo sem_memory
+python lb2_crews_avancadas/04_memory_knowledge.py --modo com_memory
+python lb2_crews_avancadas/04_memory_knowledge.py --modo com_knowledge
+python lb2_crews_avancadas/04_memory_knowledge.py --modo todos
 ```
 
 ### LB3 — Flows para Produção
@@ -105,12 +105,13 @@ crewai-course/
 ├── lb1_fundamentos/
 │   ├── 01_crew_minima.py      # Cap 1.2 — Crew com 2 agentes
 │   └── 02_sequential_vs_hierarchical.py  # Cap 1.3 — comparação de modos
-├── lb2_crews/
-│   ├── 01_sequential_crew.py  # Cap 2.1 — Crew Sequential completa
-│   ├── 02_hierarchical_crew.py # Cap 2.1 — Crew Hierarchical
-│   ├── 03_task_chains.py      # Cap 2.2 — Tasks com context/dependencies
-│   ├── 04_tools_integration.py # Cap 2.3 — built-in + custom tools
-│   └── 05_memory_knowledge.py # Cap 2.4 — Memory e Knowledge
+├── lb2_crews_avancadas/
+│   ├── 01_crew_com_tools.py   # Cap 2.1+2.3 — Crew com tools reais
+│   ├── 02_task_chains.py      # Cap 2.2 — Tasks com context + Reviewer
+│   ├── 03_tools_showcase.py   # Cap 2.3 — @tool, BaseTool, MCP pattern
+│   └── 04_memory_knowledge.py # Cap 2.4 — Memory e Knowledge
+├── knowledge/
+│   └── estrategia_empresa.txt # Documento interno para Knowledge demo
 ├── lb3_flows/
 │   ├── 01_basic_flow.py       # Cap 3.2 — Flow básico
 │   ├── 02_flow_with_crews.py  # Cap 3.3 — Flow + Crews
