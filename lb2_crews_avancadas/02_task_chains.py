@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from crewai import Agent, Task, Crew, Process
 from config import llm
-from lb2_crews_avancadas.tools_lb2 import pesquisar_dados_mercado, gerar_relatorio
+from tools.custom_tools import pesquisar_dados_mercado, gerar_relatorio
 
 
 # ============================================================
